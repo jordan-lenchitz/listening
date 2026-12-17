@@ -1,5 +1,5 @@
-# use python 3.12 slim for a small image size
-FROM python:3.12-slim
+# use python 3.15 slim for a small image size
+FROM python:3.15-slim
 
 # install system dependencies for audio processing
 RUN apt-get update && apt-get install -y --no-install-recommends \
